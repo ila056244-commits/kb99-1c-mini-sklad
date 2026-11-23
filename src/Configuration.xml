@@ -254,6 +254,8 @@
 			<CommonModule>РаботаСЦенамиТЧ</CommonModule>
 			<CommonModule>РаботаСПодборомТоваров</CommonModule>
 			<CommonModule>РегламентныеЗаданияМиниСклад</CommonModule>
+			<CommonModule>ОбменДаннымиJSON</CommonModule>
+			<HTTPService>ОбменJSON</HTTPService>
 			<ScheduledJob>ПроведениеНепроведённыхДокументов</ScheduledJob>
 			<DefinedType>ФинансовыеДанные</DefinedType>
 			<Catalog>Товары</Catalog>
