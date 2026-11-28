@@ -202,6 +202,30 @@
 	</rowsItem>
 	<rowsItem>
 		<index>7</index>
+		<row>
+			<columnsID>36865344-1891-4a7d-abf3-80f4008c927a</columnsID>
+			<c>
+				<i>1</i>
+				<c>
+					<f>10</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Склад</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>11</f>
+					<parameter>Склад</parameter>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>8</index>
 		<indexTo>9</indexTo>
 		<row>
 			<empty>true</empty>
@@ -312,6 +336,11 @@
 		<c>2</c>
 		<w>1</w>
 	</merge>
+	<merge>
+		<r>7</r>
+		<c>2</c>
+		<w>1</w>
+	</merge>
 	<namedItem xsi:type="NamedItemCells">
 		<name>Заголовок</name>
 		<area>
@@ -349,7 +378,7 @@
 		<area>
 			<type>Rows</type>
 			<beginRow>3</beginRow>
-			<endRow>6</endRow>
+			<endRow>7</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>

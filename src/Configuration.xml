@@ -246,6 +246,7 @@
 		<ChildObjects>
 			<Language>Русский</Language>
 			<Subsystem>МиниСклад</Subsystem>
+			<SessionParameter>ИмяТекущегоПользователя</SessionParameter>
 			<Role>Администратор</Role>
 			<Role>Менеджер</Role>
 			<Role>Кладовщик</Role>
@@ -260,10 +261,12 @@
 			<DefinedType>ФинансовыеДанные</DefinedType>
 			<Catalog>Товары</Catalog>
 			<Catalog>Контрагенты</Catalog>
+			<Catalog>Склады</Catalog>
 			<Document>Реализация</Document>
 			<Document>Поступление</Document>
 			<Report>ОборотыПоТоварам</Report>
 			<InformationRegister>ЦеныНоменклатуры</InformationRegister>
+			<InformationRegister>СкладыПользователей</InformationRegister>
 			<AccumulationRegister>ОстаткиТоваров</AccumulationRegister>
 			<AccumulationRegister>Продажи</AccumulationRegister>
 		</ChildObjects>

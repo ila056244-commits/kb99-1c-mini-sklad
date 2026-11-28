@@ -4,6 +4,13 @@
 	<setForAttributesByDefault>true</setForAttributesByDefault>
 	<independentRightsOfChildObjects>false</independentRightsOfChildObjects>
 	<object>
+		<name>SessionParameter.ИмяТекущегоПользователя</name>
+		<right>
+			<name>Get</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.Товары</name>
 		<right>
 			<name>Read</name>
@@ -39,9 +46,42 @@
 		<right>
 			<name>Read</name>
 			<value>true</value>
+			<restrictionByCondition>
+				<condition>ТекущаяТаблица ИЗ РегистрНакопления.Продажи КАК ТекущаяТаблица
+ГДЕ
+	ТекущаяТаблица.Склад В
+		(ВЫБРАТЬ
+			СкладыПользователей.Склад
+		ИЗ
+			РегистрСведений.СкладыПользователей КАК СкладыПользователей
+		ГДЕ
+			СкладыПользователей.ИмяПользователя = &amp;ИмяТекущегоПользователя)</condition>
+			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
+			<value>true</value>
+			<restrictionByCondition>
+				<condition>ТекущаяТаблица ИЗ РегистрНакопления.Продажи КАК ТекущаяТаблица
+ГДЕ
+	ТекущаяТаблица.Склад В
+		(ВЫБРАТЬ
+			СкладыПользователей.Склад
+		ИЗ
+			РегистрСведений.СкладыПользователей КАК СкладыПользователей
+		ГДЕ
+			СкладыПользователей.ИмяПользователя = &amp;ИмяТекущегоПользователя)</condition>
+			</restrictionByCondition>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.СкладыПользователей</name>
+		<right>
+			<name>Read</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -50,29 +90,47 @@
 		<right>
 			<name>Read</name>
 			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InputByString</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Document.Поступление</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
+			<restrictionByCondition>
+				<condition>ТекущаяТаблица ИЗ Документ.Реализация КАК ТекущаяТаблица
+ГДЕ
+	ТекущаяТаблица.Склад В
+		(ВЫБРАТЬ
+			СкладыПользователей.Склад
+		ИЗ
+			РегистрСведений.СкладыПользователей КАК СкладыПользователей
+		ГДЕ
+			СкладыПользователей.ИмяПользователя = &amp;ИмяТекущегоПользователя)</condition>
+			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Insert</name>
 			<value>true</value>
+			<restrictionByCondition>
+				<condition>ТекущаяТаблица ИЗ Документ.Реализация КАК ТекущаяТаблица
+ГДЕ
+	ТекущаяТаблица.Склад В
+		(ВЫБРАТЬ
+			СкладыПользователей.Склад
+		ИЗ
+			РегистрСведений.СкладыПользователей КАК СкладыПользователей
+		ГДЕ
+			СкладыПользователей.ИмяПользователя = &amp;ИмяТекущегоПользователя)</condition>
+			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
 			<value>true</value>
+			<restrictionByCondition>
+				<condition>ТекущаяТаблица ИЗ Документ.Реализация КАК ТекущаяТаблица
+ГДЕ
+	ТекущаяТаблица.Склад В
+		(ВЫБРАТЬ
+			СкладыПользователей.Склад
+		ИЗ
+			РегистрСведений.СкладыПользователей КАК СкладыПользователей
+		ГДЕ
+			СкладыПользователей.ИмяПользователя = &amp;ИмяТекущегоПользователя)</condition>
+			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Posting</name>
@@ -95,6 +153,101 @@
 			<value>true</value>
 		</right>
 		<right>
+			<name>InteractivePostingRegular</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InputByString</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.Поступление</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+			<restrictionByCondition>
+				<condition>ТекущаяТаблица ИЗ Документ.Поступление КАК ТекущаяТаблица
+ГДЕ
+	ТекущаяТаблица.Склад В
+		(ВЫБРАТЬ
+			СкладыПользователей.Склад
+		ИЗ
+			РегистрСведений.СкладыПользователей КАК СкладыПользователей
+		ГДЕ
+			СкладыПользователей.ИмяПользователя = &amp;ИмяТекущегоПользователя)</condition>
+			</restrictionByCondition>
+		</right>
+		<right>
+			<name>Insert</name>
+			<value>true</value>
+			<restrictionByCondition>
+				<condition>ТекущаяТаблица ИЗ Документ.Поступление КАК ТекущаяТаблица
+ГДЕ
+	ТекущаяТаблица.Склад В
+		(ВЫБРАТЬ
+			СкладыПользователей.Склад
+		ИЗ
+			РегистрСведений.СкладыПользователей КАК СкладыПользователей
+		ГДЕ
+			СкладыПользователей.ИмяПользователя = &amp;ИмяТекущегоПользователя)</condition>
+			</restrictionByCondition>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+			<restrictionByCondition>
+				<condition>ТекущаяТаблица ИЗ Документ.Поступление КАК ТекущаяТаблица
+ГДЕ
+	ТекущаяТаблица.Склад В
+		(ВЫБРАТЬ
+			СкладыПользователей.Склад
+		ИЗ
+			РегистрСведений.СкладыПользователей КАК СкладыПользователей
+		ГДЕ
+			СкладыПользователей.ИмяПользователя = &amp;ИмяТекущегоПользователя)</condition>
+			</restrictionByCondition>
+		</right>
+		<right>
+			<name>Posting</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InteractiveInsert</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InteractivePosting</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InteractivePostingRegular</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InputByString</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Catalog.Склады</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
 			<name>InputByString</name>
 			<value>true</value>
 		</right>
@@ -104,9 +257,35 @@
 		<right>
 			<name>Read</name>
 			<value>true</value>
+			<restrictionByCondition>
+				<condition>ТекущаяТаблица ИЗ РегистрНакопления.ОстаткиТоваров КАК ТекущаяТаблица
+ГДЕ
+	ТекущаяТаблица.Склад В
+		(ВЫБРАТЬ
+			СкладыПользователей.Склад
+		ИЗ
+			РегистрСведений.СкладыПользователей КАК СкладыПользователей
+		ГДЕ
+			СкладыПользователей.ИмяПользователя = &amp;ИмяТекущегоПользователя)</condition>
+			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
+			<value>true</value>
+			<restrictionByCondition>
+				<condition>ТекущаяТаблица ИЗ РегистрНакопления.ОстаткиТоваров КАК ТекущаяТаблица
+ГДЕ
+	ТекущаяТаблица.Склад В
+		(ВЫБРАТЬ
+			СкладыПользователей.Склад
+		ИЗ
+			РегистрСведений.СкладыПользователей КАК СкладыПользователей
+		ГДЕ
+			СкладыПользователей.ИмяПользователя = &amp;ИмяТекущегоПользователя)</condition>
+			</restrictionByCondition>
+		</right>
+		<right>
+			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>

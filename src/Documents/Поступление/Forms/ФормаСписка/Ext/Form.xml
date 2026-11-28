@@ -84,6 +84,11 @@
 					<ContextMenu name="КонтрагентКонтекстноеМеню" id="23"/>
 					<ExtendedTooltip name="КонтрагентРасширеннаяПодсказка" id="24"/>
 				</LabelField>
+				<LabelField name="Склад" id="25">
+					<DataPath>Список.Склад</DataPath>
+					<ContextMenu name="СкладКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="СкладРасширеннаяПодсказка" id="27"/>
+				</LabelField>
 			</ChildItems>
 		</Table>
 	</ChildItems>
